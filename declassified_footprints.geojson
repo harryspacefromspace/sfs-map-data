@@ -71630,6 +71630,166 @@
         "date": "1984-08-28",
         "country": "IR"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.94,
+              48.87
+            ],
+            [
+              140.33,
+              48.89
+            ],
+            [
+              140.42,
+              49.49
+            ],
+            [
+              140.02,
+              49.49
+            ],
+            [
+              139.94,
+              48.87
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Sovetskaya Gavan and Vanino, Khabarovsk Krai, Russia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-19670527-dzb00403700069h004001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-1967-declassified-spy-satellite-kh7-gambit-dzb00403700069h004001.jpg",
+        "entity_id": "DZB00403700069H004001",
+        "dataset": "DECLASSII",
+        "slug": "sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-19670527-dzb00403700069h004001",
+        "date": "1967-05-27",
+        "country": "RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.81712221244902,
+              35.48166155305171
+            ],
+            [
+              50.80779441954462,
+              35.631637284282014
+            ],
+            [
+              50.81401294814756,
+              35.793223539427
+            ],
+            [
+              51.13648807427129,
+              35.81087715273787
+            ],
+            [
+              51.528255376256325,
+              35.83104790628053
+            ],
+            [
+              51.56023638050001,
+              35.83248847825784
+            ],
+            [
+              51.57356179893487,
+              35.83248847825784
+            ],
+            [
+              51.66683972797893,
+              35.68433307239553
+            ],
+            [
+              51.68727203624572,
+              35.578184157614466
+            ],
+            [
+              51.69437892607765,
+              35.5355405463782
+            ],
+            [
+              51.69615564853562,
+              35.522887655764826
+            ],
+            [
+              51.69615564853562,
+              35.51746437760274
+            ],
+            [
+              51.656179393231035,
+              35.514933389062136
+            ],
+            [
+              50.830447630883896,
+              35.48166155305171
+            ],
+            [
+              50.81712221244902,
+              35.48166155305171
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Tehran, Iran",
+        "url": "https://spacefromspace.com/declassified-satellite-images/tehran-iran-19690927-ds10521073df095-096/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/tehran-iran-1969-declassified-spy-satellite-kh4a-corona-ds1052-1073df095-096.jpg",
+        "entity_id": "DS1052-1073DF095",
+        "dataset": "corona2",
+        "slug": "tehran-iran-19690927-ds10521073df095-096",
+        "date": "1969-09-27",
+        "country": "IR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.484,
+              32.796
+            ],
+            [
+              16.202,
+              32.41
+            ],
+            [
+              16.287,
+              32.632
+            ],
+            [
+              12.462,
+              33.031
+            ],
+            [
+              12.484,
+              32.796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Tripoli, Libya",
+        "url": "https://spacefromspace.com/declassified-satellite-images/tripoli-libya-19830813-d3c1218100323a003/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/tripoli-libya-1983-declassified-spy-satellite-kh9-hexagon-d3c1218-100323a003.jpg",
+        "entity_id": "D3C1218-100323A003",
+        "dataset": "DECLASSIII",
+        "slug": "tripoli-libya-19830813-d3c1218100323a003",
+        "date": "1983-08-13",
+        "country": "LY"
+      }
     }
   ]
 }
