@@ -71790,6 +71790,46 @@
         "date": "1983-08-13",
         "country": "LY"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -1.043,
+              35.794
+            ],
+            [
+              -0.044,
+              35.668
+            ],
+            [
+              -0.018,
+              35.822
+            ],
+            [
+              -0.999,
+              35.955
+            ],
+            [
+              -1.043,
+              35.794
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Arzew, Algeria",
+        "url": "https://spacefromspace.com/declassified-satellite-images/arzew-algeria-19740120-d3c1207400493f001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/arzew-algeria-1974-declassified-spy-satellite-kh9-hexagon-d3c1207-400493f001.jpg",
+        "entity_id": "D3C1207-400493F001",
+        "dataset": "DECLASSIII",
+        "slug": "arzew-algeria-19740120-d3c1207400493f001",
+        "date": "1974-01-20",
+        "country": "DZ"
+      }
     }
   ]
 }
