@@ -71830,6 +71830,46 @@
         "date": "1974-01-20",
         "country": "DZ"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.965,
+              49.882
+            ],
+            [
+              45.382,
+              49.832
+            ],
+            [
+              45.532,
+              50.232
+            ],
+            [
+              45.115,
+              50.282
+            ],
+            [
+              44.965,
+              49.882
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Kamyshin, Russia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/kamyshin-russia-19650601-dzb00401800074h018001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/kamyshin-russia-1965-declassified-spy-satellite-kh7-gambit-dzb00401800074h018001.jpg",
+        "entity_id": "DZB00401800074H018001",
+        "dataset": "DECLASSII",
+        "slug": "kamyshin-russia-19650601-dzb00401800074h018001",
+        "date": "1965-06-01",
+        "country": "RU"
+      }
     }
   ]
 }
