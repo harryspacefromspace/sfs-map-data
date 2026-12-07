@@ -71870,6 +71870,118 @@
         "date": "1965-06-01",
         "country": "RU"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.97805136220856,
+              16.33950722023897
+            ],
+            [
+              106.97805349896511,
+              16.44772198634912
+            ],
+            [
+              106.97908655460895,
+              16.462112991569803
+            ],
+            [
+              107.00078072312975,
+              16.60497245704029
+            ],
+            [
+              107.66555202994498,
+              16.565299884693953
+            ],
+            [
+              107.7569774544254,
+              16.557860367002167
+            ],
+            [
+              107.83290704424812,
+              16.55042056210235
+            ],
+            [
+              107.89953913327622,
+              16.542980470108887
+            ],
+            [
+              108.01110914281165,
+              16.5290915306472
+            ],
+            [
+              108.00852650370204,
+              16.508256248151458
+            ],
+            [
+              107.98838191864704,
+              16.387168837547204
+            ],
+            [
+              107.97856789003049,
+              16.340500289287778
+            ],
+            [
+              107.97805136220856,
+              16.33950722023897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Huế, Vietnam",
+        "url": "https://spacefromspace.com/declassified-satellite-images/hu-vietnam-19730411-d3c1205300352a049/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/hue-vietnam-1973-declassified-spy-satellite-kh9-hexagon-d3c1205-300352a049.jpg",
+        "entity_id": "D3C1205-300352A049",
+        "dataset": "DECLASSIII",
+        "slug": "hu-vietnam-19730411-d3c1205300352a049",
+        "date": "1973-04-11",
+        "country": "VN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.776,
+              21.183
+            ],
+            [
+              41.01,
+              21.062
+            ],
+            [
+              41.043,
+              21.221
+            ],
+            [
+              39.852,
+              21.401
+            ],
+            [
+              39.776,
+              21.183
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Taif, Saudi Arabia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/taif-saudi-arabia-19770909-d3c1213300483f013/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/taif-saudi-arabia-1977-declassified-spy-satellite-kh9-hexagon-d3c1213-300483f013.jpg",
+        "entity_id": "D3C1213-300483F013",
+        "dataset": "DECLASSIII",
+        "slug": "taif-saudi-arabia-19770909-d3c1213300483f013",
+        "date": "1977-09-09",
+        "country": "SA"
+      }
     }
   ]
 }
