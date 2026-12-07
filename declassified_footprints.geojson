@@ -71982,6 +71982,46 @@
         "date": "1977-09-09",
         "country": "SA"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.128,
+              6.17
+            ],
+            [
+              37.148,
+              5.85
+            ],
+            [
+              37.21,
+              6.065
+            ],
+            [
+              34.11,
+              6.395
+            ],
+            [
+              34.128,
+              6.17
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Metser, South Omo Zone, Ethiopia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/metser-south-omo-zone-ethiopia-19750112-d3c1209300486a028/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/metser-south-omo-zone-ethiopia-1975-declassified-spy-satellite-kh9-hexagon-d3c1209-300486a028.jpg",
+        "entity_id": "D3C1209-300486A028",
+        "dataset": "DECLASSIII",
+        "slug": "metser-south-omo-zone-ethiopia-19750112-d3c1209300486a028",
+        "date": "1975-01-12",
+        "country": "ET"
+      }
     }
   ]
 }
