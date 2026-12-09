@@ -72238,6 +72238,110 @@
         "date": "1984-06-28",
         "country": "ID"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              140.015,
+              48.982
+            ],
+            [
+              140.265,
+              48.865
+            ],
+            [
+              140.55,
+              49.15
+            ],
+            [
+              140.3,
+              49.265
+            ],
+            [
+              140.015,
+              48.982
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Sovetskaya Gavan and Vanino, Khabarovsk Krai, Russia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-19660520-dzb00402800086h001001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-1966-declassified-spy-satellite-kh7-gambit-dzb00402800086h001001.jpg",
+        "entity_id": "DZB00402800086H001001",
+        "dataset": "DECLASSII",
+        "slug": "sovetskaya-gavan-and-vanino-khabarovsk-krai-russia-19660520-dzb00402800086h001001",
+        "date": "1966-05-20",
+        "country": "RU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.64168524821639,
+              48.06799394529495
+            ],
+            [
+              16.21995076528975,
+              48.10094382608411
+            ],
+            [
+              16.197608741890576,
+              48.102944774312384
+            ],
+            [
+              16.197608741890576,
+              48.141101794862834
+            ],
+            [
+              16.199912043271933,
+              48.24036162749344
+            ],
+            [
+              16.202676004929565,
+              48.28685225398079
+            ],
+            [
+              16.220641755704154,
+              48.285318584603516
+            ],
+            [
+              16.658038688024032,
+              48.237444964721924
+            ],
+            [
+              16.65826901816217,
+              48.23376052143116
+            ],
+            [
+              16.644218879735885,
+              48.06799394529495
+            ],
+            [
+              16.64168524821639,
+              48.06799394529495
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Vienna, Austria",
+        "url": "https://spacefromspace.com/declassified-satellite-images/vienna-austria-19750917-d3c1210400677a066/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/vienna-austria-1975-declassified-spy-satellite-kh9-hexagon-d3c1210-400677a066.jpg",
+        "entity_id": "D3C1210-400677A066",
+        "dataset": "DECLASSIII",
+        "slug": "vienna-austria-19750917-d3c1210400677a066",
+        "date": "1975-09-17",
+        "country": "AT"
+      }
     }
   ]
 }
