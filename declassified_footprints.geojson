@@ -72342,6 +72342,46 @@
         "date": "1975-09-17",
         "country": "AT"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.6,
+              33.694
+            ],
+            [
+              -117.357,
+              33.517
+            ],
+            [
+              -117.275,
+              33.718
+            ],
+            [
+              -118.567,
+              33.843
+            ],
+            [
+              -118.6,
+              33.694
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Southern California, USA",
+        "url": "https://spacefromspace.com/declassified-satellite-images/southern-california-usa-19720130-d3c1202200114a015/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/southern-california-usa-1972-declassified-spy-satellite-kh9-hexagon-d3c1202-200114a015.jpg",
+        "entity_id": "D3C1202-200114A015",
+        "dataset": "DECLASSIII",
+        "slug": "southern-california-usa-19720130-d3c1202200114a015",
+        "date": "1972-01-30",
+        "country": "US"
+      }
     }
   ]
 }
