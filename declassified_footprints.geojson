@@ -72382,6 +72382,186 @@
         "date": "1972-01-30",
         "country": "US"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              115.96269056948218,
+              -32.31561606687256
+            ],
+            [
+              114.00812723455229,
+              -32.083739974845116
+            ],
+            [
+              114.00812723455229,
+              -32.07226310304011
+            ],
+            [
+              114.04665618681248,
+              -31.86631819469254
+            ],
+            [
+              114.18202818124024,
+              -31.560531786101986
+            ],
+            [
+              114.20181331888737,
+              -31.561419579526103
+            ],
+            [
+              116.08973197963742,
+              -31.869857625058913
+            ],
+            [
+              116.08973197963742,
+              -31.881359834931892
+            ],
+            [
+              116.08452536446713,
+              -31.90435994622121
+            ],
+            [
+              115.98455835319741,
+              -32.30416840206882
+            ],
+            [
+              115.98039306106116,
+              -32.31561606687256
+            ],
+            [
+              115.96269056948218,
+              -32.31561606687256
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Perth, Australia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/perth-australia-19761115-d3c1212400912f002-003/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/perth-australia-1976-declassified-spy-satellite-kh9-hexagon-d3c1212-400912f002-003.jpg",
+        "entity_id": "D3C1212-400912F002",
+        "dataset": "DECLASSIII",
+        "slug": "perth-australia-19761115-d3c1212400912f002-003",
+        "date": "1976-11-15",
+        "country": "AU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              47.134939365009835,
+              24.459668350105474
+            ],
+            [
+              46.19938550462701,
+              24.550860240864107
+            ],
+            [
+              46.19989926292486,
+              24.67514846987728
+            ],
+            [
+              46.201954296116256,
+              24.72837700034763
+            ],
+            [
+              46.22866972760439,
+              24.87580363312395
+            ],
+            [
+              46.260522742071025,
+              25.02072603792052
+            ],
+            [
+              46.2697703914323,
+              25.02072603792052
+            ],
+            [
+              47.22638834202694,
+              24.90331005215176
+            ],
+            [
+              47.22690210032478,
+              24.893520334106878
+            ],
+            [
+              47.207893043304374,
+              24.750782204863548
+            ],
+            [
+              47.17706754543343,
+              24.605076308187456
+            ],
+            [
+              47.14521453096681,
+              24.459668350105474
+            ],
+            [
+              47.134939365009835,
+              24.459668350105474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Riyadh, Saudi Arabia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/riyadh-saudi-arabia-19770830-d3c1213200370a004-006/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/riyadh-saudi-arabia-1977-declassified-spy-satellite-kh9-hexagon-d3c1213-200370a004-006.jpg",
+        "entity_id": "D3C1213-200370A004",
+        "dataset": "DECLASSIII",
+        "slug": "riyadh-saudi-arabia-19770830-d3c1213200370a004-006",
+        "date": "1977-08-30",
+        "country": "SA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -2.736,
+              47.218
+            ],
+            [
+              -1.39,
+              47.03
+            ],
+            [
+              -1.364,
+              47.218
+            ],
+            [
+              -2.693,
+              47.378
+            ],
+            [
+              -2.736,
+              47.218
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Nantes, France",
+        "url": "https://spacefromspace.com/declassified-satellite-images/nantes-france-19810202-d3c1216401156f012/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/nantes-france-1981-declassified-spy-satellite-kh9-hexagon-d3c1216-401156f012.jpg",
+        "entity_id": "D3C1216-401156F012",
+        "dataset": "DECLASSIII",
+        "slug": "nantes-france-19810202-d3c1216401156f012",
+        "date": "1981-02-02",
+        "country": "FR"
+      }
     }
   ]
 }
