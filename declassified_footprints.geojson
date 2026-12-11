@@ -72562,6 +72562,86 @@
         "date": "1981-02-02",
         "country": "FR"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              151.61,
+              -27.976
+            ],
+            [
+              153.48,
+              -28.191
+            ],
+            [
+              153.53,
+              -27.965
+            ],
+            [
+              151.74,
+              -27.669
+            ],
+            [
+              151.61,
+              -27.976
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Gold Coast & Southeast Queensland, Australia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/gold-coast-southeast-queensland-australia-19761118-d3c1212400931f018/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/gold-coast-southeast-queensland-australia-1976-declassified-spy-satellite-kh9-hexagon-d3c1212-400931f018.jpg",
+        "entity_id": "D3C1212-400931F018",
+        "dataset": "DECLASSIII",
+        "slug": "gold-coast-southeast-queensland-australia-19761118-d3c1212400931f018",
+        "date": "1976-11-18",
+        "country": "AU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.288,
+              29.641
+            ],
+            [
+              53.535,
+              29.45
+            ],
+            [
+              53.565,
+              29.611
+            ],
+            [
+              51.266,
+              29.872
+            ],
+            [
+              51.288,
+              29.641
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Shiraz, Iran",
+        "url": "https://spacefromspace.com/declassified-satellite-images/shiraz-iran-19801016-d3c1216300950a009/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/shiraz-iran-1980-declassified-spy-satellite-kh9-hexagon-d3c1216-300950a009.jpg",
+        "entity_id": "D3C1216-300950A009",
+        "dataset": "DECLASSIII",
+        "slug": "shiraz-iran-19801016-d3c1216300950a009",
+        "date": "1980-10-16",
+        "country": "IR"
+      }
     }
   ]
 }
