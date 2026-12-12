@@ -72710,6 +72710,46 @@
         "date": "1969-03-20",
         "country": "SA"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.43,
+              11.606
+            ],
+            [
+              109.33,
+              11.506
+            ],
+            [
+              109.36,
+              11.687
+            ],
+            [
+              108.44,
+              11.763
+            ],
+            [
+              108.43,
+              11.606
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Ninh Thuận Province, Vietnam",
+        "url": "https://spacefromspace.com/declassified-satellite-images/ninh-thun-province-vietnam-19760229-d3c1211400588a006/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/ninh-thun-province-vietnam-1976-declassified-spy-satellite-kh9-hexagon-d3c1211-400588a006.jpg",
+        "entity_id": "D3C1211-400588A006",
+        "dataset": "DECLASSIII",
+        "slug": "ninh-thun-province-vietnam-19760229-d3c1211400588a006",
+        "date": "1976-02-29",
+        "country": "VN"
+      }
     }
   ]
 }
