@@ -72642,6 +72642,74 @@
         "date": "1980-10-16",
         "country": "IR"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.7748528113676,
+              20.910516783565118
+            ],
+            [
+              38.71652611813657,
+              21.09112646648049
+            ],
+            [
+              38.70194444482881,
+              21.2505238066952
+            ],
+            [
+              38.65952503156987,
+              21.851948129604953
+            ],
+            [
+              41.23120196039279,
+              22.064555546918296
+            ],
+            [
+              41.261690913672645,
+              22.064555546918296
+            ],
+            [
+              41.30941275358895,
+              21.314728341282642
+            ],
+            [
+              41.30941275358895,
+              21.28509896174337
+            ],
+            [
+              41.28820304695948,
+              21.115850473708495
+            ],
+            [
+              41.27759819364475,
+              21.113378258296212
+            ],
+            [
+              38.81727222462654,
+              20.910516783565118
+            ],
+            [
+              38.7748528113676,
+              20.910516783565118
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Makkah Region, Saudi Arabia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/makkah-region-saudi-arabia-19690320-ds10501009da094-099/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/makkah-region-saudi-arabia-1969-declassified-spy-satellite-kh4a-corona-ds1050-1009da094-099.jpg",
+        "entity_id": "DS1050-1009DA094",
+        "dataset": "corona2",
+        "slug": "makkah-region-saudi-arabia-19690320-ds10501009da094-099",
+        "date": "1969-03-20",
+        "country": "SA"
+      }
     }
   ]
 }
