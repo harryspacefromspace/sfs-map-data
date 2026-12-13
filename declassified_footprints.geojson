@@ -61044,7 +61044,11 @@
         "dataset": "corona2",
         "slug": "aral-sea-19620518-ds09034a038mc042-043",
         "date": "1962-05-18",
-        "country": "KZ"
+        "country": "KZ",
+        "entity_ids": [
+          "DS09034A038MC042",
+          "DS09034A038MC043"
+        ]
       }
     },
     {
@@ -65740,7 +65744,26 @@
         "dataset": "corona2",
         "slug": "north-korea-19650823",
         "date": "1965-08-23",
-        "country": "KP"
+        "country": "KP",
+        "entity_ids": [
+          "DS1023-2131DA051",
+          "DS1023-2131DA052",
+          "DS1023-2131DA053",
+          "DS1023-2131DA054",
+          "DS1023-2131DA055",
+          "DS1023-2131DA056",
+          "DS1023-2131DA057",
+          "DS1023-2131DA058",
+          "DS1023-2131DA059",
+          "DS1023-2131DA060",
+          "DS1023-2131DA061",
+          "DS1023-2131DA062",
+          "DS1023-2131DA063",
+          "DS1023-2131DA064",
+          "DS1023-2131DA065",
+          "DS1023-2131DA066",
+          "DS1023-2131DA067"
+        ]
       }
     },
     {
@@ -65980,7 +66003,13 @@
         "dataset": "corona2",
         "slug": "chennai-india-19651009",
         "date": "1965-10-09",
-        "country": "IN"
+        "country": "IN",
+        "entity_ids": [
+          "DS1025-1055DA137",
+          "DS1025-1055DA138",
+          "DS1025-1055DA139",
+          "DS1025-1055DA140"
+        ]
       }
     },
     {
@@ -66380,7 +66409,11 @@
         "dataset": "DECLASSII",
         "slug": "uae-oman-1980-07-27",
         "date": "1980-07-27",
-        "country": "AE"
+        "country": "AE",
+        "entity_ids": [
+          "DZB1216-500215L011001",
+          "DZB1216-500215L012001"
+        ]
       }
     },
     {
@@ -68984,7 +69017,11 @@
         "dataset": "DECLASSIII",
         "slug": "d3c1209200190a002-003",
         "date": "1974-11-26",
-        "country": "BR"
+        "country": "BR",
+        "entity_ids": [
+          "D3C1209-200190A002",
+          "D3C1209-200190A003"
+        ]
       }
     },
     {
@@ -69124,7 +69161,11 @@
         "dataset": "corona2",
         "slug": "prague-czech-republic-19680821-ds11042220da029-030",
         "date": "1968-08-21",
-        "country": "CZ"
+        "country": "CZ",
+        "entity_ids": [
+          "DS1104-2220DA029",
+          "DS1104-2220DA030"
+        ]
       }
     },
     {
@@ -69788,7 +69829,12 @@
         "dataset": "DECLASSII",
         "slug": "maldives-19790604-ZB1215-500370L001001-3001",
         "date": "1979-06-04",
-        "country": "MV"
+        "country": "MV",
+        "entity_ids": [
+          "DZB1215-500370L001001",
+          "DZB1215-500370L002001",
+          "DZB1215-500370L003001"
+        ]
       }
     },
     {
@@ -70052,7 +70098,12 @@
         "dataset": "DECLASSII",
         "slug": "iceland-19800822-dzb1216500280l002001-004",
         "date": "1980-08-22",
-        "country": "IS"
+        "country": "IS",
+        "entity_ids": [
+          "DZB1216-500280L002001",
+          "DZB1216-500280L003001",
+          "DZB1216-500280L004001"
+        ]
       }
     },
     {
@@ -70444,7 +70495,13 @@
         "dataset": "DECLASSIII",
         "slug": "mumbai-india-19771112-d3c1218301084f016-019",
         "date": "1983-12-05",
-        "country": "IN"
+        "country": "IN",
+        "entity_ids": [
+          "D3C1218-301084F016",
+          "D3C1218-301084F017",
+          "D3C1218-301084F018",
+          "D3C1218-301084F019"
+        ]
       }
     },
     {
@@ -71040,7 +71097,13 @@
         "dataset": "DECLASSIII",
         "slug": "philadelphia-pennsylvania-usa-19740720-d3c1208400756f001-004",
         "date": "1974-07-20",
-        "country": "US"
+        "country": "US",
+        "entity_ids": [
+          "D3C1208-400756F001",
+          "D3C1208-400756F002",
+          "D3C1208-400756F003",
+          "D3C1208-400756F004"
+        ]
       }
     },
     {
@@ -71548,7 +71611,12 @@
         "dataset": "DECLASSII",
         "slug": "sulawesi-indonesia-19790522-dzb1215500302l002001-004",
         "date": "1979-05-22",
-        "country": "ID"
+        "country": "ID",
+        "entity_ids": [
+          "DZB1215-500302L002001",
+          "DZB1215-500302L003001",
+          "DZB1215-500302L004001"
+        ]
       }
     },
     {
@@ -71628,7 +71696,11 @@
         "dataset": "DECLASSIII",
         "slug": "tehran-iran-19840828-d3c1219200600a002-003",
         "date": "1984-08-28",
-        "country": "IR"
+        "country": "IR",
+        "entity_ids": [
+          "D3C1219-200600A002",
+          "D3C1219-200600A003"
+        ]
       }
     },
     {
@@ -71748,7 +71820,11 @@
         "dataset": "corona2",
         "slug": "tehran-iran-19690927-ds10521073df095-096",
         "date": "1969-09-27",
-        "country": "IR"
+        "country": "IR",
+        "entity_ids": [
+          "DS1052-1073DF095",
+          "DS1052-1073DF096"
+        ]
       }
     },
     {
@@ -72068,7 +72144,15 @@
         "dataset": "corona2",
         "slug": "bahrain-19680811-ds11041057df017-022",
         "date": "1968-08-11",
-        "country": "BH"
+        "country": "BH",
+        "entity_ids": [
+          "DS1104-1057DF017",
+          "DS1104-1057DF018",
+          "DS1104-1057DF019",
+          "DS1104-1057DF020",
+          "DS1104-1057DF021",
+          "DS1104-1057DF022"
+        ]
       }
     },
     {
@@ -72152,7 +72236,13 @@
         "dataset": "DECLASSIII",
         "slug": "bahrain-19770827-d3c1213200346a003-006",
         "date": "1977-08-27",
-        "country": "BH"
+        "country": "BH",
+        "entity_ids": [
+          "D3C1213-200346A003",
+          "D3C1213-200346A004",
+          "D3C1213-200346A005",
+          "D3C1213-200346A006"
+        ]
       }
     },
     {
@@ -72448,7 +72538,11 @@
         "dataset": "DECLASSIII",
         "slug": "perth-australia-19761115-d3c1212400912f002-003",
         "date": "1976-11-15",
-        "country": "AU"
+        "country": "AU",
+        "entity_ids": [
+          "D3C1212-400912F002",
+          "D3C1212-400912F003"
+        ]
       }
     },
     {
@@ -72520,7 +72614,12 @@
         "dataset": "DECLASSIII",
         "slug": "riyadh-saudi-arabia-19770830-d3c1213200370a004-006",
         "date": "1977-08-30",
-        "country": "SA"
+        "country": "SA",
+        "entity_ids": [
+          "D3C1213-200370A004",
+          "D3C1213-200370A005",
+          "D3C1213-200370A006"
+        ]
       }
     },
     {
@@ -72708,7 +72807,15 @@
         "dataset": "corona2",
         "slug": "makkah-region-saudi-arabia-19690320-ds10501009da094-099",
         "date": "1969-03-20",
-        "country": "SA"
+        "country": "SA",
+        "entity_ids": [
+          "DS1050-1009DA094",
+          "DS1050-1009DA095",
+          "DS1050-1009DA096",
+          "DS1050-1009DA097",
+          "DS1050-1009DA098",
+          "DS1050-1009DA099"
+        ]
       }
     },
     {
