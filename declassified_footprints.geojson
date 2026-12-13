@@ -72750,6 +72750,46 @@
         "date": "1976-02-29",
         "country": "VN"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.744,
+              -7.144
+            ],
+            [
+              112.943,
+              -7.332
+            ],
+            [
+              112.969,
+              -7.151
+            ],
+            [
+              110.723,
+              -6.885
+            ],
+            [
+              110.744,
+              -7.144
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Central & East Java, Indonesia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/central-east-java-indonesia-19790820-d3c1215401256a005/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/central-east-java-indonesia-1979-declassified-spy-satellite-kh9-hexagon-d3c1215-401256a005.jpg",
+        "entity_id": "D3C1215-401256A005",
+        "dataset": "DECLASSIII",
+        "slug": "central-east-java-indonesia-19790820-d3c1215401256a005",
+        "date": "1979-08-20",
+        "country": "ID"
+      }
     }
   ]
 }
