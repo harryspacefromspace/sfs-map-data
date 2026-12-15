@@ -66029,11 +66029,11 @@
       },
       "properties": {
         "title": "Chennai, India",
-        "url": "https://spacefromspace.com/declassified-satellite-images/chennai-india-19651009/",
+        "url": "https://spacefromspace.com/declassified-satellite-images/chennai-india-19651009-ds10251055da137-140/",
         "thumbnail": "https://media.spacefromspace.com/images/uploads/chennai-india-1965-declassified-spy-satellite-kh4a-corona-ds1025-1055da137_140.jpg",
         "entity_id": "DS1025-1055DA137",
         "dataset": "corona2",
-        "slug": "chennai-india-19651009",
+        "slug": "chennai-india-19651009-ds10251055da137-140",
         "date": "1965-10-09",
         "country": "IN",
         "entity_ids": [
@@ -73116,6 +73116,141 @@
           "D3C1212-400931F043",
           "D3C1212-400931F044",
           "D3C1212-400931F045"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -8.161,
+              53.499
+            ],
+            [
+              -6.418,
+              53.36
+            ],
+            [
+              -5.882,
+              55.429
+            ],
+            [
+              -7.71,
+              55.577
+            ],
+            [
+              -8.161,
+              53.499
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Ireland & Northern Ireland",
+        "url": "https://spacefromspace.com/declassified-satellite-images/ireland-19740415-dzb1208500026l002001-004/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/ireland-1974-declassified-spy-satellite-kh9-hexagon-mapping.jpg",
+        "entity_id": "DZB1208-500026L002001",
+        "dataset": "DECLASSII",
+        "slug": "ireland-19740415-dzb1208500026l002001-004",
+        "date": "1974-04-15",
+        "country": "IE",
+        "entity_ids": [
+          "DZB1208-500026L002001",
+          "DZB1208-500026L003001",
+          "DZB1208-500026L004001"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.22,
+              23.174
+            ],
+            [
+              121.376,
+              23.049
+            ],
+            [
+              121.659,
+              25.172
+            ],
+            [
+              120.487,
+              25.298
+            ],
+            [
+              120.22,
+              23.174
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Taiwan",
+        "url": "https://spacefromspace.com/declassified-satellite-images/taiwan-19760112-dzb1211500140l013001-015/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/taiwan-1976-declassified-spy-satellite-kh9-hexagon-mapping.jpg",
+        "entity_id": "DZB1211-500140L013001",
+        "dataset": "DECLASSII",
+        "slug": "taiwan-19760112-dzb1211500140l013001-015",
+        "date": "1976-01-12",
+        "country": "TW",
+        "entity_ids": [
+          "DZB1211-500140L013001",
+          "DZB1211-500140L014001",
+          "DZB1211-500140L015001"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              45.306,
+              24.924
+            ],
+            [
+              47.645,
+              24.692
+            ],
+            [
+              47.698,
+              24.908
+            ],
+            [
+              45.304,
+              25.147
+            ],
+            [
+              45.306,
+              24.924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Riyadh, Saudi Arabia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/riyadh-saudi-arabia-19840717-d3c1219-100126a037-039/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/riyadh-saudi-arabia-19840717-d3c1219-100126a038__thumb__693f55d47e29955b1bccbd92_riyadh-saudi-arabia-1984-declassified-spy-satellite-kh9-hexagon-thumb.jpg",
+        "entity_id": "D3C1219-100126A037",
+        "dataset": "DECLASSIII",
+        "slug": "riyadh-saudi-arabia-19840717-d3c1219-100126a037-039",
+        "date": "1984-07-17",
+        "country": "SA",
+        "entity_ids": [
+          "D3C1219-100126A037",
+          "D3C1219-100126A038",
+          "D3C1219-100126A039"
         ]
       }
     }
