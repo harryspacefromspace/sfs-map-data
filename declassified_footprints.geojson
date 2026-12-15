@@ -72993,11 +72993,11 @@
       },
       "properties": {
         "title": "UAE & Oman",
-        "url": "https://spacefromspace.com/declassified-satellite-images/uae-oman-19650504-ds10191071da003-024/",
+        "url": "https://spacefromspace.com/declassified-satellite-images/ds10191071da003-024/",
         "thumbnail": "https://media.spacefromspace.com/images/uploads/uae-oman-1965-declassified-spy-satellite-kh4a-corona-ds1019-1071da003-024.jpg",
         "entity_id": "DS1019-1071DA003",
         "dataset": "corona2",
-        "slug": "uae-oman-19650504-ds10191071da003-024",
+        "slug": "ds10191071da003-024",
         "date": "1965-05-04",
         "country": "AE",
         "entity_ids": [
