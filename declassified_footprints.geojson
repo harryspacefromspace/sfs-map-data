@@ -45014,46 +45014,6 @@
         "coordinates": [
           [
             [
-              47.34718028820715,
-              24.94417356720824
-            ],
-            [
-              46.262297025359096,
-              25.058589992373214
-            ],
-            [
-              46.18945334403748,
-              24.49022976026918
-            ],
-            [
-              47.274336606885534,
-              24.37528944953785
-            ],
-            [
-              47.34718028820715,
-              24.94417356720824
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "title": "Riyadh, Saudi Arabia",
-        "url": "https://spacefromspace.com/declassified-satellite-images/riyadh-saudi-arabia-19840717-d3c1219-100126a038/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/riyadh-saudi-arabia-19840717-d3c1219-100126a038__thumb__693f55d47e29955b1bccbd92_riyadh-saudi-arabia-1984-declassified-spy-satellite-kh9-hexagon-thumb.jpg",
-        "entity_id": "D3C1219-100126A038",
-        "dataset": "DECLASSIII",
-        "slug": "riyadh-saudi-arabia-19840717-d3c1219-100126a038",
-        "date": "1984-07-17",
-        "country": "SA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -122.07,
               38.565
             ],
@@ -56230,11 +56190,11 @@
       },
       "properties": {
         "title": "Baikonur Cosmodrome, Kazakhstan",
-        "url": "https://spacefromspace.com/declassified-satellite-images/baikonur-cosmodrome-19690924-ds1048-1087df030/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/baikonur-cosmodrome-19690924-f__thumb__67fb1a2da7124abc194ac43f_baikonur-tyuratam-cosmodrome-declassified-kh4a-corona-spy-satellite-image-n1--Thumb---2-.jpg",
+        "url": "https://spacefromspace.com/declassified-satellite-images/baikonur-cosmodrome-19680924-ds1048-1087df030/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/baikonur-cosmodrome-19680924-ds1048-1087df030__thumb__67fb1a1cefbb81d7257fc807_baikonur-tyuratam-cosmodrome-kh4a-corona-spy-satellite-n1-rocket-1968--Thumb---2-.jpg",
         "entity_id": "DS1048-1087DF030",
         "dataset": "corona2",
-        "slug": "baikonur-cosmodrome-19690924-ds1048-1087df030",
+        "slug": "baikonur-cosmodrome-19680924-ds1048-1087df030",
         "date": "1968-09-24",
         "country": "KZ"
       }
@@ -57446,11 +57406,11 @@
       },
       "properties": {
         "title": "Baikonur Cosmodrome, Kazakhstan",
-        "url": "https://spacefromspace.com/declassified-satellite-images/baikonur-cosmodrome-19690924-ds1048-1087da028/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/baikonur-cosmodrome-19690924-a__thumb__67fb38561746ed163356d47e_baikonur-tyuratam-cosmodrome-declassified-kh4a-corona-spy-satellite-image-n1--Thumb-.jpg",
+        "url": "https://spacefromspace.com/declassified-satellite-images/baikonur-cosmodrome-19680924-ds1048-1087da028/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/baikonur-cosmodrome-19680924-ds1048-1087da028__thumb__67fb1e95fb163757cb8a081a_baikonur-tyuratam-cosmodrome-kh4a-corona-spy-satellite-n1-rocket-1968--Thumb-.jpg",
         "entity_id": "DS1048-1087DA028",
         "dataset": "corona2",
-        "slug": "baikonur-cosmodrome-19690924-ds1048-1087da028",
+        "slug": "baikonur-cosmodrome-19680924-ds1048-1087da028",
         "date": "1968-09-24",
         "country": "KZ"
       }
@@ -61810,46 +61770,6 @@
         "coordinates": [
           [
             [
-              -6.798185397510644,
-              52.05506998079486
-            ],
-            [
-              -5.801828270409898,
-              55.43929689493175
-            ],
-            [
-              -7.652282895258739,
-              55.62150657273142
-            ],
-            [
-              -8.648640022359483,
-              52.25259600125097
-            ],
-            [
-              -6.798185397510644,
-              52.05506998079486
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "title": "Ireland & Northern Ireland",
-        "url": "https://spacefromspace.com/declassified-satellite-images/dzb1208-500026l003001/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/ireland-1974-declassified-spy-satellite-kh9-hexagon-mapping.jpg",
-        "entity_id": "DZB1208-500026L003001",
-        "dataset": "DECLASSII",
-        "slug": "dzb1208-500026l003001",
-        "date": "1974-04-15",
-        "country": "IE"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               47.238,
               30.366
             ],
@@ -64601,94 +64521,6 @@
         "slug": "malaspina-galcier-alaska-usa-19721019-d3c1204100125a004",
         "date": "1972-10-19",
         "country": "CA"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              121.05991059073548,
-              21.72402323193318
-            ],
-            [
-              119.9486488703084,
-              21.891548280490472
-            ],
-            [
-              119.92285172322717,
-              21.897067743518907
-            ],
-            [
-              119.92682051508612,
-              21.9485724207384
-            ],
-            [
-              120.2820273864365,
-              24.06192109123162
-            ],
-            [
-              120.5320612735326,
-              25.358798448037575
-            ],
-            [
-              120.5638116084022,
-              25.358798448037575
-            ],
-            [
-              120.58960875548343,
-              25.355214840348573
-            ],
-            [
-              121.69293289219266,
-              25.195636925893215
-            ],
-            [
-              121.71873003927388,
-              25.190254241905574
-            ],
-            [
-              121.71873003927388,
-              25.165131905522763
-            ],
-            [
-              121.71476124741586,
-              25.14179938675672
-            ],
-            [
-              121.34764800048866,
-              23.05317936329361
-            ],
-            [
-              121.33772602084225,
-              22.99843352297884
-            ],
-            [
-              121.09562971746311,
-              21.75901716832941
-            ],
-            [
-              121.08769213374615,
-              21.72402323193318
-            ],
-            [
-              121.05991059073548,
-              21.72402323193318
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "title": "Taiwan",
-        "url": "https://spacefromspace.com/declassified-satellite-images/taiwan-19760112-dzb1211500140l014001/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/taiwan-1976-declassified-spy-satellite-kh9-hexagon-mapping.jpg",
-        "entity_id": "DZB1211-500140L014001",
-        "dataset": "DECLASSII",
-        "slug": "taiwan-19760112-dzb1211500140l014001",
-        "date": "1976-01-12",
-        "country": "TW"
       }
     },
     {
@@ -73216,24 +73048,24 @@
         "coordinates": [
           [
             [
-              45.306,
-              24.924
+              47.34718028820715,
+              24.94417356720824
             ],
             [
-              47.645,
-              24.692
+              46.262297025359096,
+              25.058589992373214
             ],
             [
-              47.698,
-              24.908
+              46.18945334403748,
+              24.49022976026918
             ],
             [
-              45.304,
-              25.147
+              47.274336606885534,
+              24.37528944953785
             ],
             [
-              45.306,
-              24.924
+              47.34718028820715,
+              24.94417356720824
             ]
           ]
         ]
@@ -73251,6 +73083,87 @@
           "D3C1219-100126A037",
           "D3C1219-100126A038",
           "D3C1219-100126A039"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.2823632860634,
+              33.33242092573739
+            ],
+            [
+              -118.98705275269478,
+              33.58813386117751
+            ],
+            [
+              -118.98705275269478,
+              33.60124677614403
+            ],
+            [
+              -118.94538462341808,
+              33.83309199392759
+            ],
+            [
+              -118.89538286828602,
+              34.07965114898438
+            ],
+            [
+              -118.84075132101212,
+              34.321670743063486
+            ],
+            [
+              -118.8250100277298,
+              34.321670743063486
+            ],
+            [
+              -118.76852656359917,
+              34.31478739711479
+            ],
+            [
+              -117.13606185438074,
+              34.1095582223353
+            ],
+            [
+              -117.13606185438074,
+              34.08271902742176
+            ],
+            [
+              -117.1564329398049,
+              33.81385959817038
+            ],
+            [
+              -117.21106448707881,
+              33.57270435043104
+            ],
+            [
+              -117.26847390963782,
+              33.33319460755303
+            ],
+            [
+              -117.2823632860634,
+              33.33242092573739
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Los Angeles, USA",
+        "url": "https://spacefromspace.com/declassified-satellite-images/los-angeles-usa-19801127-d3c1216401026f002-004/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/los-angeles-usa-1980-declassified-spy-satellite-kh9-hexagon-d3c1216-401026f002-004.jpg",
+        "entity_id": "D3C1216-401026F002",
+        "dataset": "DECLASSIII",
+        "slug": "los-angeles-usa-19801127-d3c1216401026f002-004",
+        "date": "1980-11-27",
+        "country": "US",
+        "entity_ids": [
+          "D3C1216-401026F002",
+          "D3C1216-401026F003",
+          "D3C1216-401026F004"
         ]
       }
     }
