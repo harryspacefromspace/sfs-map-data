@@ -58462,46 +58462,6 @@
         "coordinates": [
           [
             [
-              -101.024,
-              19.244
-            ],
-            [
-              -98.433,
-              19.465
-            ],
-            [
-              -98.406,
-              19.676
-            ],
-            [
-              -101.084,
-              19.442
-            ],
-            [
-              -101.024,
-              19.244
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "title": "Mexico City, Mexico",
-        "url": "https://spacefromspace.com/declassified-satellite-images/mexico-city-mexico-19680315-ds1046-1015da024/",
-        "thumbnail": "https://media.spacefromspace.com/images/uploads/mexico-city-mexico-1968__thumb__67fb293bc6125e041899ab6e_mexico-city-1968-spy-satellite-declassified-kh4a-corona--Thumb-.jpeg",
-        "entity_id": "DS1046-1015DA024",
-        "dataset": "corona2",
-        "slug": "mexico-city-mexico-19680315-ds1046-1015da024",
-        "date": "1968-03-15",
-        "country": "MX"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -69.14810720936634,
               76.17348398453055
             ],
@@ -60034,13 +59994,21 @@
       },
       "properties": {
         "title": "Nioghalvfjerdsfjorden, Greenland",
-        "url": "https://spacefromspace.com/declassified-satellite-images/nioghalvfjerdsfjorden-greenland-19660622-ds1034-1009df015/",
+        "url": "https://spacefromspace.com/declassified-satellite-images/nioghalvfjerdsfjorden-greenland-19660622-ds10341009df015-020/",
         "thumbnail": "https://media.spacefromspace.com/images/uploads/nioghalvfjerdsfjorden-greenland__thumb__67fb2ca52d1b01e097d4d83f_nioghalvfjerdsfjorden-greenland-1966-declassified-satellite-corona--Thumb-.jpg",
         "entity_id": "DS1034-1009DF015",
         "dataset": "corona2",
-        "slug": "nioghalvfjerdsfjorden-greenland-19660622-ds1034-1009df015",
+        "slug": "nioghalvfjerdsfjorden-greenland-19660622-ds10341009df015-020",
         "date": "1966-06-22",
-        "country": "IS"
+        "country": "IS",
+        "entity_ids": [
+          "DS1034-1009DF015",
+          "DS1034-1009DF016",
+          "DS1034-1009DF017",
+          "DS1034-1009DF018",
+          "DS1034-1009DF019",
+          "DS1034-1009DF020"
+        ]
       }
     },
     {
@@ -73253,6 +73221,131 @@
           "D3C1216-100112A002",
           "D3C1216-100112A003",
           "D3C1216-100112A004"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.765,
+              37.959
+            ],
+            [
+              60.049,
+              37.675
+            ],
+            [
+              60.064,
+              37.86
+            ],
+            [
+              57.823,
+              38.14
+            ],
+            [
+              57.765,
+              37.959
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Ashgabat, Turkmenistan",
+        "url": "https://spacefromspace.com/declassified-satellite-images/ashgabat-turkmenistan-19820619-d3c1217200403f016/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/ashgabat-turkmenistan-1982-declassified-spy-satellite-kh9-hexagon-d3c1217-200403f016.jpg",
+        "entity_id": "D3C1217-200403F016",
+        "dataset": "DECLASSIII",
+        "slug": "ashgabat-turkmenistan-19820619-d3c1217200403f016",
+        "date": "1982-06-19",
+        "country": "TM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.26216082116674,
+              19.26146048511074
+            ],
+            [
+              -99.26242850585551,
+              19.653125262041385
+            ],
+            [
+              -99.26162545178917,
+              19.714111146167408
+            ],
+            [
+              -99.25787786614626,
+              19.715118982137376
+            ],
+            [
+              -99.23619540635514,
+              19.71789049829764
+            ],
+            [
+              -98.98109189794842,
+              19.749381623456337
+            ],
+            [
+              -98.85902767986502,
+              19.76373951455406
+            ],
+            [
+              -98.84082512102803,
+              19.76575455373729
+            ],
+            [
+              -98.83306226505343,
+              19.766006431844698
+            ],
+            [
+              -98.83306226505343,
+              19.705544283969143
+            ],
+            [
+              -98.8386836435178,
+              19.571690623725534
+            ],
+            [
+              -98.85394167077823,
+              19.27838817854822
+            ],
+            [
+              -98.87080580617132,
+              19.27712497822202
+            ],
+            [
+              -99.25413028050335,
+              19.26146048511074
+            ],
+            [
+              -99.26216082116674,
+              19.26146048511074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Mexico City, Mexico",
+        "url": "https://spacefromspace.com/declassified-satellite-images/mexico-city-mexico-19680315-ds10461015da023-025/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/mexico-city-mexico-1968__thumb__67fb293bc6125e041899ab6e_mexico-city-1968-spy-satellite-declassified-kh4a-corona--Thumb-.jpeg",
+        "entity_id": "DS1046-1015DA023",
+        "dataset": "corona2",
+        "slug": "mexico-city-mexico-19680315-ds10461015da023-025",
+        "date": "1968-03-15",
+        "country": "MX",
+        "entity_ids": [
+          "DS1046-1015DA023",
+          "DS1046-1015DA024",
+          "DS1046-1015DA025"
         ]
       }
     }
