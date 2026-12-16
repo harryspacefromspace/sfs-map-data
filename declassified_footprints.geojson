@@ -73348,6 +73348,46 @@
           "DS1046-1015DA025"
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.423,
+              44.69
+            ],
+            [
+              33.916,
+              44.481
+            ],
+            [
+              33.942,
+              44.7
+            ],
+            [
+              32.468,
+              44.876
+            ],
+            [
+              32.423,
+              44.69
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Sevastopol, Crimea",
+        "url": "https://spacefromspace.com/declassified-satellite-images/sevastopol-crimea-19840910-d3c1219200712f009/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/sevastopol-crimea-1984-declassified-spy-satellite-kh9-hexagon-d3c1219-200712f009.jpg",
+        "entity_id": "D3C1219-200712F009",
+        "dataset": "DECLASSIII",
+        "slug": "sevastopol-crimea-19840910-d3c1219200712f009",
+        "date": "1984-09-10",
+        "country": "UA"
+      }
     }
   ]
 }
