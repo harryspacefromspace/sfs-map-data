@@ -73440,6 +73440,74 @@
         "date": "1984-09-10",
         "country": "UA"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.20304384724065,
+              5.103931969482846
+            ],
+            [
+              99.43755332254197,
+              5.280117104251338
+            ],
+            [
+              99.43755332254197,
+              5.467258927167287
+            ],
+            [
+              99.46057745562359,
+              5.614912994155165
+            ],
+            [
+              99.47991772741216,
+              5.614912994155165
+            ],
+            [
+              101.27948396907162,
+              5.435155362972249
+            ],
+            [
+              101.27948396907162,
+              5.414057802503415
+            ],
+            [
+              101.25461790534348,
+              5.268189463696303
+            ],
+            [
+              101.22422604967574,
+              5.114027232324553
+            ],
+            [
+              101.22054218838267,
+              5.103931969482846
+            ],
+            [
+              101.20304384724065,
+              5.103931969482846
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Penang and Northern Peninsular Malaysia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/penang-and-northern-peninsular-malaysia-19840222-d3c1218401694a019-020/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/penang-and-northern-peninsular-malaysia-1984-declassified-spy-satellite-kh9-hexagon-d3c1218-401694a019-020.jpg",
+        "entity_id": "D3C1218-401694A019",
+        "dataset": "DECLASSIII",
+        "slug": "penang-and-northern-peninsular-malaysia-19840222-d3c1218401694a019-020",
+        "date": "1984-02-22",
+        "country": "MY",
+        "entity_ids": [
+          "D3C1218-401694A019",
+          "D3C1218-401694A020"
+        ]
+      }
     }
   ]
 }
