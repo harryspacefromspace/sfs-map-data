@@ -73807,6 +73807,166 @@
           "DS009048046DF010"
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.064,
+              -29.933
+            ],
+            [
+              31.777,
+              -30.113
+            ],
+            [
+              31.823,
+              -29.909
+            ],
+            [
+              30.179,
+              -29.655
+            ],
+            [
+              30.064,
+              -29.933
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Durban, South Africa",
+        "url": "https://spacefromspace.com/declassified-satellite-images/durban-south-africa-19780723-d3c1214401003f032/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/durban-south-africa-1978-declassified-spy-satellite-kh9-hexagon-d3c1214-401003f032.jpg",
+        "entity_id": "D3C1214-401003F032",
+        "dataset": "DECLASSIII",
+        "slug": "durban-south-africa-19780723-d3c1214401003f032",
+        "date": "1978-07-23",
+        "country": "ZA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -4.743,
+              40.389
+            ],
+            [
+              -3.547,
+              40.263
+            ],
+            [
+              -3.514,
+              40.421
+            ],
+            [
+              -4.682,
+              40.571
+            ],
+            [
+              -4.743,
+              40.389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Madrid, Spain",
+        "url": "https://spacefromspace.com/declassified-satellite-images/madrid-spain-19780804-d3c1214401111f010/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/madrid-spain-1978-declassified-spy-satellite-kh9-hexagon-d3c1214-401111f010.jpg",
+        "entity_id": "D3C1214-401111F010",
+        "dataset": "DECLASSIII",
+        "slug": "madrid-spain-19780804-d3c1214401111f010",
+        "date": "1978-08-04",
+        "country": "ES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.697,
+              -16.78
+            ],
+            [
+              -48.565,
+              -16.881
+            ],
+            [
+              -48.544,
+              -16.689
+            ],
+            [
+              -49.696,
+              -16.553
+            ],
+            [
+              -49.697,
+              -16.78
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Goiânia, Brazil",
+        "url": "https://spacefromspace.com/declassified-satellite-images/goiania-brazil-19790709-d3c1215300943a012/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/goiania-brazil-1979-declassified-spy-satellite-kh9-hexagon-d3c1215-300943a012.jpg",
+        "entity_id": "D3C1215-300943A012",
+        "dataset": "DECLASSIII",
+        "slug": "goiania-brazil-19790709-d3c1215300943a012",
+        "date": "1979-07-09",
+        "country": "BR"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.469,
+              23.589
+            ],
+            [
+              58.975,
+              23.462
+            ],
+            [
+              59.004,
+              23.707
+            ],
+            [
+              57.466,
+              23.878
+            ],
+            [
+              57.469,
+              23.589
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Muscat, Oman",
+        "url": "https://spacefromspace.com/declassified-satellite-images/muscat-oman-19801206-d3c1216401033a002/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/muscat-oman-1980-declassified-spy-satellite-kh9-hexagon-d3c1216-401033a002.jpg",
+        "entity_id": "D3C1216-401033A002",
+        "dataset": "DECLASSIII",
+        "slug": "muscat-oman-19801206-d3c1216401033a002",
+        "date": "1980-12-06",
+        "country": "OM"
+      }
     }
   ]
 }
