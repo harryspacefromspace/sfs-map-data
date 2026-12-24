@@ -70333,11 +70333,11 @@
       },
       "properties": {
         "title": "Mumbai, India",
-        "url": "https://spacefromspace.com/declassified-satellite-images/mumbai-india-19771112-d3c1218301084f016-019/",
+        "url": "https://spacefromspace.com/declassified-satellite-images/mumbai-india-19831205-d3c1218301084f016-019/",
         "thumbnail": "https://media.spacefromspace.com/images/uploads/mumbai-india-1983-declassified-spy-satellite-kh9-hexagon-d3c1218-301084f016-019.jpg",
         "entity_id": "D3C1218-301084F016",
         "dataset": "DECLASSIII",
-        "slug": "mumbai-india-19771112-d3c1218301084f016-019",
+        "slug": "mumbai-india-19831205-d3c1218301084f016-019",
         "date": "1983-12-05",
         "country": "IN",
         "entity_ids": [
@@ -74042,6 +74042,83 @@
           "D3C1218-401761F002",
           "D3C1218-401761F003",
           "D3C1218-401761F004"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69.92628942523392,
+              34.172647004823546
+            ],
+            [
+              68.57242539425752,
+              34.274393403514416
+            ],
+            [
+              68.54795797201096,
+              34.2774561469512
+            ],
+            [
+              68.5294220460666,
+              34.434119395989946
+            ],
+            [
+              68.5294220460666,
+              34.50806527911333
+            ],
+            [
+              68.58354694982414,
+              34.81232235743137
+            ],
+            [
+              68.59689281650408,
+              34.81232235743137
+            ],
+            [
+              68.61542874244844,
+              34.81049649659077
+            ],
+            [
+              70.011554684578,
+              34.64295421532318
+            ],
+            [
+              70.011554684578,
+              34.624656341764926
+            ],
+            [
+              69.99895025493582,
+              34.476905994263504
+            ],
+            [
+              69.94037672895165,
+              34.172647004823546
+            ],
+            [
+              69.92628942523392,
+              34.172647004823546
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Kabul, Afghanistan",
+        "url": "https://spacefromspace.com/declassified-satellite-images/kabul-afghanistan-19800708-d3c1216100174a038-040/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/kabul-afghanistan-1980-declassified-spy-satellite-kh9-hexagon-d3c1216-100174a038-040.jpg",
+        "entity_id": "D3C1216-100174A038",
+        "dataset": "DECLASSIII",
+        "slug": "kabul-afghanistan-19800708-d3c1216100174a038-040",
+        "date": "1980-07-08",
+        "country": "AF",
+        "entity_ids": [
+          "D3C1216-100174A038",
+          "D3C1216-100174A039",
+          "D3C1216-100174A040"
         ]
       }
     }
