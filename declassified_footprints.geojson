@@ -438,7 +438,8 @@
         "dataset": "DECLASSII",
         "slug": "baikonur-cosmodrome-19650601-dzb00401800073h012002",
         "date": "1965-06-01",
-        "country": "KZ"
+        "country": "KZ",
+        "corrected": true
       }
     },
     {
@@ -2598,7 +2599,8 @@
         "dataset": "DECLASSII",
         "slug": "dnipro-ukraine-19650126-dzb00401500042h014002",
         "date": "1965-01-26",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -11846,7 +11848,8 @@
         "dataset": "DECLASSII",
         "slug": "poti-georgia-19641205-dzb00401400009h015002",
         "date": "1964-12-05",
-        "country": "GE"
+        "country": "GE",
+        "corrected": true
       }
     },
     {
@@ -15458,7 +15461,8 @@
         "entity_ids": [
           "DZB00403700099H003001",
           "DZB00403700099H004001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -17250,7 +17254,8 @@
         "dataset": "DECLASSIII",
         "slug": "armavir-russia-19720121-d3c1202-100013a027",
         "date": "1972-01-21",
-        "country": "RU"
+        "country": "RU",
+        "corrected": true
       }
     },
     {
@@ -18414,7 +18419,8 @@
         "dataset": "DECLASSIII",
         "slug": "amsterdam-the-netherlands-19820530-d3c1217-100203a010",
         "date": "1982-05-30",
-        "country": "NL"
+        "country": "NL",
+        "corrected": true
       }
     },
     {
@@ -18610,7 +18616,8 @@
         "dataset": "DECLASSIII",
         "slug": "birmingham-england-19730815-d3c1206-300341f006",
         "date": "1973-08-15",
-        "country": "GB"
+        "country": "GB",
+        "corrected": true
       }
     },
     {
@@ -19358,7 +19365,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19740106-d3c1207-300378f029",
         "date": "1974-01-06",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -19558,7 +19566,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19840129-d3c1218-401497a059",
         "date": "1984-01-29",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -19906,7 +19915,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19810227-d3c1216-401384f067",
         "date": "1981-02-27",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -20150,7 +20160,8 @@
         "dataset": "DECLASSIII",
         "slug": "groom-lake-area-51-19710617-d3c1201-100017a041",
         "date": "1971-06-17",
-        "country": "US"
+        "country": "US",
+        "corrected": true
       }
     },
     {
@@ -20318,7 +20329,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19790515-d3c1215-200545a011",
         "date": "1979-05-15",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -20482,7 +20494,8 @@
         "dataset": "DECLASSIII",
         "slug": "h-3-air-base-iraq-19780705-d3c1214-300853f032",
         "date": "1978-07-05",
-        "country": "IQ"
+        "country": "IQ",
+        "corrected": true
       }
     },
     {
@@ -20642,7 +20655,8 @@
         "dataset": "DECLASSIII",
         "slug": "ds1025-1069da082",
         "date": "1972-11-06",
-        "country": "AU"
+        "country": "AU",
+        "corrected": true
       }
     },
     {
@@ -20882,7 +20896,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19820518-d3c1217-100073a012",
         "date": "1982-05-18",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -30356,7 +30371,8 @@
         "dataset": "DECLASSIII",
         "slug": "cape-canaveral-19780721-d3c1214-300989a017",
         "date": "1978-07-21",
-        "country": ""
+        "country": "",
+        "corrected": true
       }
     },
     {
@@ -30484,7 +30500,8 @@
         "dataset": "DECLASSIII",
         "slug": "h-3-air-base-iraq-19840916-d3c1219-200781f002",
         "date": "1984-09-16",
-        "country": "IQ"
+        "country": "IQ",
+        "corrected": true
       }
     },
     {
@@ -30640,7 +30657,8 @@
         "dataset": "DECLASSIII",
         "slug": "london-england-19730815-d3c1206-300341a012",
         "date": "1973-08-15",
-        "country": "GB"
+        "country": "GB",
+        "corrected": true
       }
     },
     {
@@ -38508,7 +38526,8 @@
         "dataset": "DECLASSIII",
         "slug": "mykolaiv-ukraine-19800717-d3c1216-100240a019",
         "date": "1980-07-17",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -38804,7 +38823,8 @@
         "dataset": "DECLASSIII",
         "slug": "new-york-city-19710616-d3c1201-100004f043",
         "date": "1971-06-16",
-        "country": "US"
+        "country": "US",
+        "corrected": true
       }
     },
     {
@@ -39204,7 +39224,8 @@
         "dataset": "DECLASSIII",
         "slug": "mykolaiv-ukraine-19720715-d3c1203-100125a064",
         "date": "1972-07-15",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -39384,7 +39405,8 @@
         "dataset": "DECLASSIII",
         "slug": "montreal-canada-19710616-d3c1201-100004a017",
         "date": "1971-06-16",
-        "country": "CA"
+        "country": "CA",
+        "corrected": true
       }
     },
     {
@@ -39544,7 +39566,8 @@
         "dataset": "DECLASSIII",
         "slug": "odesa-ukraine-19800717-d3c1216-100240a023",
         "date": "1980-07-17",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -44656,7 +44679,8 @@
         "dataset": "DECLASSIII",
         "slug": "mykolaiv-ukraine-19770903-d3c1213-200413a017",
         "date": "1977-09-03",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -45712,7 +45736,8 @@
         "dataset": "DECLASSIII",
         "slug": "tehran-iran-19720711-d3c1203-100057a113",
         "date": "1972-07-11",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -55648,7 +55673,8 @@
         "dataset": "DECLASSIII",
         "slug": "woomera-australia-19750613-d3c1210-100055a004",
         "date": "1975-06-13",
-        "country": "AU"
+        "country": "AU",
+        "corrected": true
       }
     },
     {
@@ -55928,7 +55954,8 @@
         "dataset": "corona2",
         "slug": "ds1025-1069da082-1",
         "date": "1965-10-10",
-        "country": "AU"
+        "country": "AU",
+        "corrected": true
       }
     },
     {
@@ -56680,7 +56707,8 @@
         "dataset": "corona2",
         "slug": "al-ain-uae-19650504-ds1019-1071da015",
         "date": "1965-05-04",
-        "country": "AE"
+        "country": "AE",
+        "corrected": true
       }
     },
     {
@@ -56944,7 +56972,8 @@
         "dataset": "corona2",
         "slug": "franz-josef-land-arctic-19620918-ds009043003aa028",
         "date": "1962-09-18",
-        "country": "RU"
+        "country": "RU",
+        "corrected": true
       }
     },
     {
@@ -58652,7 +58681,8 @@
         "dataset": "corona2",
         "slug": "thule-air-base-greenland-19660627-ds1034-2091da012",
         "date": "1966-06-27",
-        "country": "CA"
+        "country": "CA",
+        "corrected": true
       }
     },
     {
@@ -59832,7 +59862,8 @@
         "dataset": "corona2",
         "slug": "pituffik-space-base-thule-air-base-greenland-19690321-ds1050-1029da012",
         "date": "1969-03-21",
-        "country": "CA"
+        "country": "CA",
+        "corrected": true
       }
     },
     {
@@ -60060,7 +60091,8 @@
           "DS1034-1009DF018",
           "DS1034-1009DF019",
           "DS1034-1009DF020"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -61020,7 +61052,8 @@
         "entity_ids": [
           "DS09034A038MC042",
           "DS09034A038MC043"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -62940,7 +62973,8 @@
         "dataset": "corona2",
         "slug": "cemo-nuclear-test-site-in-ekker-algeria-19681108-ds11051075df010",
         "date": "1968-11-08",
-        "country": "DZ"
+        "country": "DZ",
+        "corrected": true
       }
     },
     {
@@ -63184,7 +63218,8 @@
         "dataset": "DECLASSIII",
         "slug": "dimona-nuclear-research-centre-negev-israel-19741228-d3c1209300385f016",
         "date": "1974-12-28",
-        "country": "IL"
+        "country": "IL",
+        "corrected": true
       }
     },
     {
@@ -63604,7 +63639,8 @@
         "dataset": "DECLASSIII",
         "slug": "isfahan-iran-19780504-d3c1214200420a026",
         "date": "1978-05-04",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -63924,7 +63960,8 @@
         "dataset": "DECLASSIII",
         "slug": "bushehr-iran-19770914-d3c1213300514a006",
         "date": "1977-09-14",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -64020,7 +64057,8 @@
         "dataset": "DECLASSIII",
         "slug": "bandar-abbas-iran-19780320-d3c1214100039f007",
         "date": "1978-03-20",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -64164,7 +64202,8 @@
         "dataset": "DECLASSIII",
         "slug": "hamadan-airbase-iran-19800625-d3c1216100065f001",
         "date": "1980-06-25",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -64500,7 +64539,8 @@
         "dataset": "DECLASSIII",
         "slug": "malaspina-galcier-alaska-usa-19721019-d3c1204100125a004",
         "date": "1972-10-19",
-        "country": "CA"
+        "country": "CA",
+        "corrected": true
       }
     },
     {
@@ -64692,7 +64732,8 @@
         "dataset": "DECLASSII",
         "slug": "uae-and-northern-oman-19760726-dzb1212500088l001001",
         "date": "1976-07-26",
-        "country": "OM"
+        "country": "OM",
+        "corrected": true
       }
     },
     {
@@ -65108,7 +65149,8 @@
         "dataset": "corona2",
         "slug": "ahmedabad-india-19651011-ds10252087df054",
         "date": "1965-10-11",
-        "country": "IN"
+        "country": "IN",
+        "corrected": true
       }
     },
     {
@@ -65607,7 +65649,8 @@
           "DS1023-2131DA065",
           "DS1023-2131DA066",
           "DS1023-2131DA067"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -65853,7 +65896,8 @@
           "DS1025-1055DA138",
           "DS1025-1055DA139",
           "DS1025-1055DA140"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -66257,7 +66301,8 @@
         "entity_ids": [
           "DZB1216-500215L011001",
           "DZB1216-500215L012001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -68017,7 +68062,8 @@
         "dataset": "corona2",
         "slug": "havana-cuba-19621124-ds009048046df010",
         "date": "1962-11-24",
-        "country": "CU"
+        "country": "CU",
+        "corrected": true
       }
     },
     {
@@ -68277,7 +68323,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19720124-d3c1202100047f014",
         "date": "1972-01-24",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -68413,7 +68460,8 @@
         "dataset": "DECLASSIII",
         "slug": "chernobyl-ukraine-19760915-d3c1212300570f029",
         "date": "1976-09-15",
-        "country": "UA"
+        "country": "UA",
+        "corrected": true
       }
     },
     {
@@ -68741,7 +68789,8 @@
         "dataset": "DECLASSII",
         "slug": "moscow-russia-19660716-dzb00403000058h014002",
         "date": "1966-07-16",
-        "country": "RU"
+        "country": "RU",
+        "corrected": true
       }
     },
     {
@@ -68865,7 +68914,8 @@
         "entity_ids": [
           "D3C1209-200190A002",
           "D3C1209-200190A003"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -69009,7 +69059,8 @@
         "entity_ids": [
           "DS1104-2220DA029",
           "DS1104-2220DA030"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -69229,7 +69280,8 @@
         "dataset": "DECLASSIII",
         "slug": "karachi-pakistan-19831115-d3c1218300943a040",
         "date": "1983-11-15",
-        "country": "PK"
+        "country": "PK",
+        "corrected": true
       }
     },
     {
@@ -69365,7 +69417,8 @@
         "dataset": "DECLASSIII",
         "slug": "addis-ababa-ethiopia-19790514-d3c1215200533f006",
         "date": "1979-05-14",
-        "country": "ET"
+        "country": "ET",
+        "corrected": true
       }
     },
     {
@@ -69473,7 +69526,8 @@
         "dataset": "DECLASSIII",
         "slug": "monterrey-mexico-19831209-d3c1218301114a002",
         "date": "1983-12-09",
-        "country": "MX"
+        "country": "MX",
+        "corrected": true
       }
     },
     {
@@ -69678,7 +69732,8 @@
           "DZB1215-500370L001001",
           "DZB1215-500370L002001",
           "DZB1215-500370L003001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -69947,7 +70002,8 @@
           "DZB1216-500280L002001",
           "DZB1216-500280L003001",
           "DZB1216-500280L004001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -70175,7 +70231,8 @@
         "dataset": "DECLASSIII",
         "slug": "bechar-algeria-19751223-d3c1211100139a005",
         "date": "1975-12-23",
-        "country": "DZ"
+        "country": "DZ",
+        "corrected": true
       }
     },
     {
@@ -70345,7 +70402,8 @@
           "D3C1218-301084F017",
           "D3C1218-301084F018",
           "D3C1218-301084F019"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -70457,7 +70515,8 @@
         "dataset": "DECLASSIII",
         "slug": "ulaanbaatar-mongolia-19730925-d3c1206400661f002",
         "date": "1973-09-25",
-        "country": "MN"
+        "country": "MN",
+        "corrected": true
       }
     },
     {
@@ -70947,7 +71006,8 @@
           "D3C1208-400756F002",
           "D3C1208-400756F003",
           "D3C1208-400756F004"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -71167,7 +71227,8 @@
         "dataset": "DECLASSIII",
         "slug": "taranto-italy-19710617-d3c1201100013a024",
         "date": "1971-06-17",
-        "country": "IT"
+        "country": "IT",
+        "corrected": true
       }
     },
     {
@@ -71323,7 +71384,8 @@
         "dataset": "DECLASSIII",
         "slug": "kharg-island-iran-19840918-d3c1219200801f022",
         "date": "1984-09-18",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -71391,7 +71453,8 @@
         "dataset": "DECLASSIII",
         "slug": "lavan-island-iran-19840817-d3c1219200491a021",
         "date": "1984-08-17",
-        "country": "IR"
+        "country": "IR",
+        "corrected": true
       }
     },
     {
@@ -71460,7 +71523,8 @@
           "DZB1215-500302L002001",
           "DZB1215-500302L003001",
           "DZB1215-500302L004001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -71544,7 +71608,8 @@
         "entity_ids": [
           "D3C1219-200600A002",
           "D3C1219-200600A003"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -71668,7 +71733,8 @@
         "entity_ids": [
           "DS1052-1073DF095",
           "DS1052-1073DF096"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -71860,7 +71926,8 @@
         "dataset": "DECLASSIII",
         "slug": "hu-vietnam-19730411-d3c1205300352a049",
         "date": "1973-04-11",
-        "country": "VN"
+        "country": "VN",
+        "corrected": true
       }
     },
     {
@@ -71996,7 +72063,8 @@
           "DS1104-1057DF020",
           "DS1104-1057DF021",
           "DS1104-1057DF022"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72086,7 +72154,8 @@
           "D3C1213-200346A004",
           "D3C1213-200346A005",
           "D3C1213-200346A006"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72190,7 +72259,8 @@
         "dataset": "DECLASSIII",
         "slug": "vienna-austria-19750917-d3c1210400677a066",
         "date": "1975-09-17",
-        "country": "AT"
+        "country": "AT",
+        "corrected": true
       }
     },
     {
@@ -72302,7 +72372,8 @@
         "entity_ids": [
           "D3C1212-400912F002",
           "D3C1212-400912F003"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72379,7 +72450,8 @@
           "D3C1213-200370A004",
           "D3C1213-200370A005",
           "D3C1213-200370A006"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72575,7 +72647,8 @@
           "DS1050-1009DA097",
           "DS1050-1009DA098",
           "DS1050-1009DA099"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72751,7 +72824,8 @@
           "DS1019-1071DA022",
           "DS1019-1071DA023",
           "DS1019-1071DA024"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72844,7 +72918,8 @@
           "D3C1212-400931F043",
           "D3C1212-400931F044",
           "D3C1212-400931F045"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72889,7 +72964,8 @@
           "DZB1208-500026L002001",
           "DZB1208-500026L003001",
           "DZB1208-500026L004001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -72982,7 +73058,8 @@
           "DZB1211-500140L013001",
           "DZB1211-500140L014001",
           "DZB1211-500140L015001"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73027,7 +73104,8 @@
           "D3C1219-100126A037",
           "D3C1219-100126A038",
           "D3C1219-100126A039"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73108,7 +73186,8 @@
           "D3C1216-401026F002",
           "D3C1216-401026F003",
           "D3C1216-401026F004"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73189,7 +73268,8 @@
           "D3C1216-100112A002",
           "D3C1216-100112A003",
           "D3C1216-100112A004"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73314,7 +73394,8 @@
           "DS1046-1015DA023",
           "DS1046-1015DA024",
           "DS1046-1015DA025"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73422,7 +73503,8 @@
         "entity_ids": [
           "D3C1218-401694A019",
           "D3C1218-401694A020"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73500,7 +73582,8 @@
           "D3C1215-200581A009",
           "D3C1215-200581A010",
           "D3C1215-200581A011"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73577,7 +73660,8 @@
           "DS1015-1030DA045",
           "DS1015-1030DA046",
           "DS1015-1030DA047"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73652,7 +73736,8 @@
           "D3C1215-300978F006",
           "D3C1215-300978F007",
           "D3C1215-300978F008"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73721,7 +73806,8 @@
           "DS009048046DF008",
           "DS009048046DF009",
           "DS009048046DF010"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -73958,7 +74044,8 @@
           "D3C1218-401761F002",
           "D3C1218-401761F003",
           "D3C1218-401761F004"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74035,7 +74122,8 @@
           "D3C1216-100174A038",
           "D3C1216-100174A039",
           "D3C1216-100174A040"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74104,7 +74192,8 @@
           "DS1037-2100DA040",
           "DS1037-2100DA041",
           "DS1037-2100DA042"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74180,7 +74269,8 @@
         "entity_ids": [
           "D3C1212-200449A003",
           "D3C1212-200449A004"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74259,7 +74349,8 @@
           "D3C1217-401726A018",
           "D3C1217-401726A019",
           "D3C1217-401726A020"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74347,7 +74438,8 @@
         "entity_ids": [
           "D3C1217-200733A008",
           "D3C1217-200733A009"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74428,7 +74520,8 @@
           "D3C1202-200148F005",
           "D3C1202-200148F006",
           "D3C1202-200148F007"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74499,7 +74592,8 @@
           "D3C1212-200346A009",
           "D3C1212-200346A010",
           "D3C1212-200346A011"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74576,7 +74670,8 @@
           "D3C1216-100026A006",
           "D3C1216-100026A007",
           "D3C1216-100026A008"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74644,7 +74739,8 @@
         "entity_ids": [
           "D3C1213-400780A045",
           "D3C1213-400780A046"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74720,7 +74816,8 @@
         "entity_ids": [
           "D3C1217-401994F004",
           "D3C1217-401994F005"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74796,7 +74893,8 @@
         "entity_ids": [
           "D3C1214-100079F004",
           "D3C1214-100079F005"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74872,7 +74970,8 @@
         "entity_ids": [
           "D3C1208-100061F025",
           "D3C1208-100061F026"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -74965,7 +75064,8 @@
           "DS009048046DA014",
           "DS009048046DA015",
           "DS009048046DA016"
-        ]
+        ],
+        "corrected": true
       }
     },
     {
@@ -75037,7 +75137,128 @@
         "entity_ids": [
           "D3C1217-401630A008",
           "D3C1217-401630A009"
+        ],
+        "corrected": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.491,
+              42.654
+            ],
+            [
+              -70.629,
+              42.202
+            ],
+            [
+              -70.61,
+              42.378
+            ],
+            [
+              -75.295,
+              42.958
+            ],
+            [
+              -75.491,
+              42.654
+            ]
+          ]
         ]
+      },
+      "properties": {
+        "title": "Boston, USA",
+        "url": "https://spacefromspace.com/declassified-satellite-images/boston-usa-19721116-d3c1204300441f004/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/boston-usa-1972-declassified-spy-satellite-kh9-hexagon-d3c1204-300441f004.jpg",
+        "entity_id": "D3C1204-300441F004",
+        "dataset": "DECLASSIII",
+        "slug": "boston-usa-19721116-d3c1204300441f004",
+        "date": "1972-11-16",
+        "country": "US"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83.96,
+              25.722
+            ],
+            [
+              86.188,
+              25.404
+            ],
+            [
+              86.18,
+              25.637
+            ],
+            [
+              83.993,
+              25.886
+            ],
+            [
+              83.96,
+              25.722
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Panta, India",
+        "url": "https://spacefromspace.com/declassified-satellite-images/panta-india-19821013-d3c1217401636f009/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/panta-india-1982-declassified-spy-satellite-kh9-hexagon-d3c1217-401636f009.jpg",
+        "entity_id": "D3C1217-401636F009",
+        "dataset": "DECLASSIII",
+        "slug": "panta-india-19821013-d3c1217401636f009",
+        "date": "1982-10-13",
+        "country": "IN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.422,
+              -7.018
+            ],
+            [
+              110.787,
+              -7.438
+            ],
+            [
+              110.773,
+              -7.195
+            ],
+            [
+              107.498,
+              -6.784
+            ],
+            [
+              107.422,
+              -7.018
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Java, Indonesia",
+        "url": "https://spacefromspace.com/declassified-satellite-images/java-indonesia-19840628-d3c1219100022f007/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/bandung-indonesia-1984-declassified-spy-satellite-kh9-hexagon-d3c1219-100022f007.jpg",
+        "entity_id": "D3C1219-100022F007",
+        "dataset": "DECLASSIII",
+        "slug": "java-indonesia-19840628-d3c1219100022f007",
+        "date": "1984-06-28",
+        "country": "ID"
       }
     }
   ]
