@@ -75334,6 +75334,46 @@
         ],
         "corrected": true
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              104.82,
+              21.041
+            ],
+            [
+              108.01,
+              20.686
+            ],
+            [
+              108.08,
+              20.898
+            ],
+            [
+              104.8,
+              21.265
+            ],
+            [
+              104.82,
+              21.041
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Hanoi, Vietnam",
+        "url": "https://spacefromspace.com/declassified-satellite-images/hanoi-vietnam-19740101-d3c1207300338a054/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/hanoi-vietnam-1974-declassified-spy-satellite-kh9-hexagon-d3c1207-300338a054.jpg",
+        "entity_id": "D3C1207-300338A054",
+        "dataset": "DECLASSIII",
+        "slug": "hanoi-vietnam-19740101-d3c1207300338a054",
+        "date": "1974-01-01",
+        "country": "VN"
+      }
     }
   ]
 }
