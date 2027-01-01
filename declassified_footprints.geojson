@@ -75358,6 +75358,86 @@
         "date": "1974-01-01",
         "country": "VN"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.2,
+              50.6
+            ],
+            [
+              25.45,
+              50.5
+            ],
+            [
+              25.915,
+              50.915
+            ],
+            [
+              25.665,
+              51.032
+            ],
+            [
+              25.2,
+              50.6
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Lutsk, Ukraine",
+        "url": "https://spacefromspace.com/declassified-satellite-images/lutsk-ukraine-19660519-dzb00402800075h020001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/lutsk-ukraine-1966-declassified-spy-satellite-kh7-gambit-dzb00402800075h020001.jpg",
+        "entity_id": "DZB00402800075H020001",
+        "dataset": "DECLASSII",
+        "slug": "lutsk-ukraine-19660519-dzb00402800075h020001",
+        "date": "1966-05-19",
+        "country": "UA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.6,
+              33.45
+            ],
+            [
+              36.8,
+              33.45
+            ],
+            [
+              36.8,
+              33.865
+            ],
+            [
+              36.6,
+              33.85
+            ],
+            [
+              36.6,
+              33.45
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Ad Dumayr, Syria",
+        "url": "https://spacefromspace.com/declassified-satellite-images/ad-dumayr-syria-19660609-dzb00402900090h026001/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/ad-dumayr-syria-1966-declassified-spy-satellite-kh7-gambit-dzb00402900090h026001.jpg",
+        "entity_id": "DZB00402900090H026001",
+        "dataset": "DECLASSII",
+        "slug": "ad-dumayr-syria-19660609-dzb00402900090h026001",
+        "date": "1966-06-09",
+        "country": "SY"
+      }
     }
   ]
 }
