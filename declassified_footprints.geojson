@@ -69975,11 +69975,11 @@
       },
       "properties": {
         "title": "Iceland",
-        "url": "https://spacefromspace.com/declassified-satellite-images/iceland-19800822-dzb1216500280l002001-004/",
+        "url": "https://spacefromspace.com/declassified-satellite-images/dzb1216500280l002001-004/",
         "thumbnail": "https://media.spacefromspace.com/images/uploads/iceland-1980-declassified-spy-satellite-kh9-hexagon-dzb1216-500280l003001.jpg",
         "entity_id": "DZB1216-500280L002001",
         "dataset": "DECLASSII",
-        "slug": "iceland-19800822-dzb1216500280l002001-004",
+        "slug": "dzb1216500280l002001-004",
         "date": "1980-08-22",
         "country": "IS",
         "entity_ids": [
@@ -75437,6 +75437,75 @@
         "slug": "ad-dumayr-syria-19660609-dzb00402900090h026001",
         "date": "1966-06-09",
         "country": "SY"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              67.78893910447006,
+              41.04549806468968
+            ],
+            [
+              67.70818366219271,
+              41.241033291492506
+            ],
+            [
+              67.69100165319753,
+              41.40116912391277
+            ],
+            [
+              70.85764591100984,
+              41.607214332622085
+            ],
+            [
+              71.06726642075108,
+              41.620070384785365
+            ],
+            [
+              71.10163043874144,
+              41.620070384785365
+            ],
+            [
+              71.12740345223422,
+              41.47207111433317
+            ],
+            [
+              71.12740345223422,
+              41.4553194521561
+            ],
+            [
+              71.09819403694242,
+              41.27593508665665
+            ],
+            [
+              71.09303943424385,
+              41.26171808815015
+            ],
+            [
+              67.82673952425948,
+              41.04549806468968
+            ],
+            [
+              67.78893910447006,
+              41.04549806468968
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "Tashkent, Uzbekistan",
+        "url": "https://spacefromspace.com/declassified-satellite-images/tashkent-uzbekistan-19660923-ds10351039da030/",
+        "thumbnail": "https://media.spacefromspace.com/images/uploads/tashkent-uzbekistan-1966-declassified-spy-satellite-kh4a-corona-ds1035-1039da030-031.jpg",
+        "entity_id": "DS1035-1039DA030",
+        "dataset": "corona2",
+        "slug": "tashkent-uzbekistan-19660923-ds10351039da030",
+        "date": "1966-09-23",
+        "country": "UZ",
+        "corrected": true
       }
     }
   ]
